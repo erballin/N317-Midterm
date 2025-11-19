@@ -18,10 +18,20 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className="min-h-screen">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+        className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}>
+        <nav className="bg-stone-800 p-2 flex justify-around text-white">
+          <a className="hover:underline" href="/">
+            Home
+          </a>
+          <a className="hover:underline" href="/students">
+            Students
+          </a>
+          <a className="hover:underline" href="/faculty">
+            Faculty
+          </a>
+        </nav>
         {children}
       </body>
     </html>
