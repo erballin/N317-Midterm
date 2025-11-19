@@ -17,6 +17,7 @@ export default function Home() {
       {studentData.map((studentInfo, index) => (
         <StudentCard
           key={index}
+          index={index.toString()}
           name={studentInfo.name}
           major={studentInfo.major}
           year={studentInfo.year}
